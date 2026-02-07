@@ -18,23 +18,31 @@ import {
 } from 'lucide-react';
 
 const djInfo = {
-  name: 'DJ Kojic San',
+  name: 'DJ KOJI',
   tagline: 'Creating Unforgettable Musical Experiences',
-  genres: ['House', 'Techno', 'EDM', 'Hip-Hop', 'Trap', 'R&B', 'Electronic'],
+  genres: ['House', 'Miami Bass', 'Baile Funk', 'Hip-Hop', 'Trap', 'R&B', 'Jersey Club', 'Amapiano'],
   highlights: [
-    '100+ Events Performed',
-    '5+ Years DJ Experience',
-    'Club & Festival Performances',
-    'Private Events & Weddings',
+    '15 Events Performed',
+    '1 Year DJ Experience',
+    'Club & Cafe Performances',
+    'Private Events & Parties',
     'Custom Mix Sets',
     'Live Remixing',
   ],
   venues: [
-    'Clubs & Nightlife Venues',
-    'Festivals & Concerts',
-    'Corporate Events',
-    'Private Parties',
-    'Weddings & Celebrations',
+    'Lockdown Bar',
+    'Karma Secret Bar',
+    'BASMNT',
+    'Cova (La Union)',
+    'Hatch Cafe',
+    'OOTO Cafe',
+    'Axis Dance Studio',
+    'Mood Room',
+    'Highland Smokehouse',
+    'Renaissance Baguio',
+    'Don Chow',
+    'Noir Cafe',
+    'The Penthouse',
   ],
   services: [
     {
@@ -90,7 +98,7 @@ export default function DJSection() {
             DJ Press Kit & Services
           </h2>
           <p className="text-lg text-foreground/70 max-w-2xl mx-auto">
-            Professional DJ services with years of experience creating unforgettable musical experiences
+            Professional DJ services with a year of experience creating unforgettable musical experiences
           </p>
         </div>
 
@@ -292,16 +300,12 @@ export default function DJSection() {
             <CardContent>
               <div className="grid grid-cols-2 gap-4">
                 <div className="text-center p-5 rounded-xl border-2 hover:scale-110 transition-all" style={{ borderColor: '#f9731630', backgroundColor: 'rgba(249, 115, 22, 0.05)' }}>
-                  <div className="text-4xl font-bold mb-1" style={{ color: '#f97316' }}>100+</div>
+                  <div className="text-4xl font-bold mb-1" style={{ color: '#f97316' }}>15</div>
                   <div className="text-sm text-foreground/70">Events</div>
                 </div>
                 <div className="text-center p-5 rounded-xl border-2 hover:scale-110 transition-all" style={{ borderColor: '#ec489940', backgroundColor: 'rgba(236, 72, 153, 0.05)' }}>
-                  <div className="text-4xl font-bold mb-1" style={{ color: '#ec4899' }}>5+</div>
-                  <div className="text-sm text-foreground/70">Years</div>
-                </div>
-                <div className="text-center p-5 rounded-xl border-2 hover:scale-110 transition-all" style={{ borderColor: '#8b5cf640', backgroundColor: 'rgba(139, 92, 246, 0.05)' }}>
-                  <div className="text-4xl font-bold mb-1" style={{ color: '#8b5cf6' }}>10K+</div>
-                  <div className="text-sm text-foreground/70">Audience</div>
+                  <div className="text-4xl font-bold mb-1" style={{ color: '#ec4899' }}>1</div>
+                  <div className="text-sm text-foreground/70">Year</div>
                 </div>
                 <div className="text-center p-5 rounded-xl border-2 hover:scale-110 transition-all" style={{ borderColor: '#d946ef40', backgroundColor: 'rgba(217, 70, 239, 0.05)' }}>
                   <div className="text-4xl font-bold mb-1" style={{ color: '#d946ef' }}>7</div>

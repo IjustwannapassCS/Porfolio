@@ -91,7 +91,7 @@ export default function Footer() {
             <div className="space-y-4">
               <div className="flex items-center gap-2 text-sm text-foreground/70">
                 <Mail className="h-4 w-4" style={{ color: '#d946ef' }} />
-                <span>carlos@bautista.dev</span>
+                <span>carlosbautista050401@gmail.com</span>
               </div>
               <div className="flex items-center gap-2 text-sm text-foreground/70">
                 <MapPin className="h-4 w-4" style={{ color: '#8b5cf6' }} />
@@ -124,7 +124,7 @@ export default function Footer() {
                   style={{ borderColor: '#ec4899' }}
                 >
                   <a
-                    href="https://linkedin.com/in/carlosbautista"
+                    href="https://linkedin.com/in/carlos-miguel-bautista-947784242/"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="LinkedIn"
@@ -159,10 +159,6 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-foreground/60">
             © {new Date().getFullYear()} Carlos Miguel V. Bautista. All rights reserved.
-          </p>
-          <p className="text-sm text-foreground/60 flex items-center gap-1">
-            Made with <Heart className="h-4 w-4" style={{ color: '#f97316', fill: '#f97316' }} /> using
-            <span style={{ color: '#8b5cf6' }}>Next.js & Tailwind CSS</span>
           </p>
           <Button
             variant="ghost"

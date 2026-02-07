@@ -100,7 +100,7 @@ export default function ContactSection() {
                   </div>
                   <div>
                     <h4 className="font-semibold mb-1 text-foreground">Email</h4>
-                    <p className="text-foreground/80">carlos@bautista.dev</p>
+                    <p className="text-foreground/80">Carlosbautista050401@gmail.com</p>
                   </div>
                 </div>
 
@@ -141,7 +141,7 @@ export default function ContactSection() {
                       style={{ borderColor: '#ec4899' }}
                     >
                       <a
-                        href="https://linkedin.com/in/carlosbautista"
+                        href="https://linkedin.com/in/carlos-miguel-bautista-947784242/"
                         target="_blank"
                         rel="noopener noreferrer"
                       >
@@ -157,7 +157,7 @@ export default function ContactSection() {
                       style={{ borderColor: '#06b6d4' }}
                     >
                       <a
-                        href="https://github.com/carlosbautista"
+                        href="https://github.com/MiguelLearningAI"
                         target="_blank"
                         rel="noopener noreferrer"
                       >

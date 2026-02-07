@@ -50,10 +50,10 @@ const toolCategories = [
     icon: Music,
     color: '#8b5cf6',
     tools: [
-      { name: 'Ableton Live', icon: Headphones },
+      { name: 'Adobe Audition', icon: Headphones },
       { name: 'FL Studio', icon: Speaker },
-      { name: 'Pro Tools', icon: Music },
-      { name: 'Logic Pro', icon: Headphones },
+      { name: 'Soundcloud', icon: Music },
+      { name: 'Spotify', icon: Headphones },
     ],
   },
   {
@@ -61,8 +61,8 @@ const toolCategories = [
     icon: Disc3,
     color: '#f97316',
     tools: [
-      { name: 'Pioneer DDJ', icon: Disc3 },
-      { name: ' rekordbox', icon: Radio },
+      { name: 'Hercules Inpulse 300 MK2', icon: Disc3 },
+      { name: 'Serato DJ Pro', icon: Radio },
       { name: 'Controllers', icon: Speaker },
       { name: 'Mixers', icon: Cpu },
     ],
