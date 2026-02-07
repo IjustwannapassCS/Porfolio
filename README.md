@@ -1,141 +1,254 @@
-# 🚀 Welcome to Z.ai Code Scaffold
+# Carlos Miguel V. Bautista - Portfolio Website
 
-A modern, production-ready web application scaffold powered by cutting-edge technologies, designed to accelerate your development with [Z.ai](https://chat.z.ai)'s AI-powered coding assistance.
+A modern, dark-themed personal portfolio website with vibrant neon accents, featuring development work, DJ services, music production, and creative skills.
 
-## ✨ Technology Stack
+## 🎨 Theme
 
-This scaffold provides a robust foundation built with:
+- **Background**: Pure black (#000000)
+- **Text**: Pure white (#ffffff)
+- **Accent Colors**: Vibrant neon palette
+  - Green (#06b6d4) - Development projects
+  - Purple/Violet (#d946ef) - Primary buttons, your name
+  - Pink (#ec4899) - DJ tagline, contact section
+  - Blue (#8b5cf6) - Audio tools, production section
+  - Orange (#f97316) - DJ icon, services, stats
+  - Emerald (#10b981) - Footer links, some elements
 
-### 🎯 Core Framework
-- **⚡ Next.js 16** - The React framework for production with App Router
-- **📘 TypeScript 5** - Type-safe JavaScript for better developer experience
-- **🎨 Tailwind CSS 4** - Utility-first CSS framework for rapid UI development
+## ✨ Features
 
-### 🧩 UI Components & Styling
-- **🧩 shadcn/ui** - High-quality, accessible components built on Radix UI
-- **🎯 Lucide React** - Beautiful & consistent icon library
-- **🌈 Framer Motion** - Production-ready motion library for React
-- **🎨 Next Themes** - Perfect dark mode in 2 lines of code
-
-### 📋 Forms & Validation
-- **🎣 React Hook Form** - Performant forms with easy validation
-- **✅ Zod** - TypeScript-first schema validation
-
-### 🔄 State Management & Data Fetching
-- **🐻 Zustand** - Simple, scalable state management
-- **🔄 TanStack Query** - Powerful data synchronization for React
-- **🌐 Fetch** - Promise-based HTTP request
-
-### 🗄️ Database & Backend
-- **🗄️ Prisma** - Next-generation TypeScript ORM
-- **🔐 NextAuth.js** - Complete open-source authentication solution
-
-### 🎨 Advanced UI Features
-- **📊 TanStack Table** - Headless UI for building tables and datagrids
-- **🖱️ DND Kit** - Modern drag and drop toolkit for React
-- **📊 Recharts** - Redefined chart library built with React and D3
-- **🖼️ Sharp** - High performance image processing
-
-### 🌍 Internationalization & Utilities
-- **🌍 Next Intl** - Internationalization library for Next.js
-- **📅 Date-fns** - Modern JavaScript date utility library
-- **🪝 ReactUse** - Collection of essential React hooks for modern development
-
-## 🎯 Why This Scaffold?
-
-- **🏎️ Fast Development** - Pre-configured tooling and best practices
-- **🎨 Beautiful UI** - Complete shadcn/ui component library with advanced interactions
-- **🔒 Type Safety** - Full TypeScript configuration with Zod validation
-- **📱 Responsive** - Mobile-first design principles with smooth animations
-- **🗄️ Database Ready** - Prisma ORM configured for rapid backend development
-- **🔐 Auth Included** - NextAuth.js for secure authentication flows
-- **📊 Data Visualization** - Charts, tables, and drag-and-drop functionality
-- **🌍 i18n Ready** - Multi-language support with Next Intl
-- **🚀 Production Ready** - Optimized build and deployment settings
-- **🤖 AI-Friendly** - Structured codebase perfect for AI assistance
+- ✅ Dark theme with pure black background
+- ✅ Responsive design (mobile, tablet, desktop)
+- ✅ Smooth scroll navigation
+- ✅ Animated sections with floating elements
+- ✅ Neon color accents throughout
+- ✅ Interactive hover effects
+- ✅ DJ Press Kit with vibrant animations
+- ✅ Music Production portfolio with audio player UI
+- ✅ Creative skills displayed as tool badges
+- ✅ Contact form with validation
+- ✅ Social media integration (Instagram, LinkedIn, GitHub)
 
 ## 🚀 Quick Start
 
-```bash
-# Install dependencies
-bun install
+### Prerequisites
 
-# Start development server
-bun run dev
+Make sure you have one of the following:
+- **Node.js** (version 18 or higher) - https://nodejs.org/
+- **Bun** (recommended - faster) - https://bun.sh/
+- **npm** (also works)
 
-# Build for production
-bun run build
+### Installation
 
-# Start production server
-bun start
-```
+1. **Navigate to project folder**
+   ```bash
+   cd D:\WEBSITES\portfolio
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) to see your application running.
+2. **Install dependencies**
+   ```bash
+   # Using Bun (recommended, faster)
+   bun install
 
-## 🤖 Powered by Z.ai
+   # OR using npm
+   npm install
+   ```
 
-This scaffold is optimized for use with [Z.ai](https://chat.z.ai) - your AI assistant for:
+3. **Run development server**
+   ```bash
+   # With Bun
+   bun run dev
 
-- **💻 Code Generation** - Generate components, pages, and features instantly
-- **🎨 UI Development** - Create beautiful interfaces with AI assistance  
-- **🔧 Bug Fixing** - Identify and resolve issues with intelligent suggestions
-- **📝 Documentation** - Auto-generate comprehensive documentation
-- **🚀 Optimization** - Performance improvements and best practices
+   # OR with npm
+   npm run dev
+   ```
 
-Ready to build something amazing? Start chatting with Z.ai at [chat.z.ai](https://chat.z.ai) and experience the future of AI-powered development!
+4. **Open in browser**
+   ```
+   http://localhost:3000
+   ```
 
 ## 📁 Project Structure
 
 ```
-src/
-├── app/                 # Next.js App Router pages
-├── components/          # Reusable React components
-│   └── ui/             # shadcn/ui components
-├── hooks/              # Custom React hooks
-└── lib/                # Utility functions and configurations
+portfolio/
+├── src/
+│   ├── app/
+│   │   ├── globals.css          # Dark theme styling (black background, white text)
+│   │   ├── layout.tsx           # Main layout (dark mode forced)
+│   │   └── page.tsx             # Home page with all sections
+│   │   └── api/
+│   │       └── contact/
+│   │           └── route.ts  # Contact form API endpoint
+│   ├── components/
+│   │   ├── layout/          # Header, Footer
+│   │   ├── sections/         # All page sections
+│   │   ├── portfolio/         # Animated wrapper
+│   │   └── ui/             # shadcn/ui components
+│   ├── hooks/               # Custom React hooks
+│   └── lib/                # Utilities
+├── public/
+│   └── images/              # Profile, resume, DJ, production photos
+├── package.json               # Dependencies and scripts
+├── tsconfig.json             # TypeScript configuration
+├── next.config.ts            # Next.js configuration
+└── tailwind.config.ts         # Tailwind CSS configuration
 ```
 
-## 🎨 Available Features & Components
+## 📦 Available Scripts
 
-This scaffold includes a comprehensive set of modern web development tools:
+```bash
+bun run dev       # Start development server (port 3000)
+bun run build     # Create production build
+bun run start     # Start production server
+bun run lint      # Run ESLint
+```
 
-### 🧩 UI Components (shadcn/ui)
-- **Layout**: Card, Separator, Aspect Ratio, Resizable Panels
-- **Forms**: Input, Textarea, Select, Checkbox, Radio Group, Switch
-- **Feedback**: Alert, Toast (Sonner), Progress, Skeleton
-- **Navigation**: Breadcrumb, Menubar, Navigation Menu, Pagination
-- **Overlay**: Dialog, Sheet, Popover, Tooltip, Hover Card
-- **Data Display**: Badge, Avatar, Calendar
+## 🎨 Color Palette Reference
 
-### 📊 Advanced Data Features
-- **Tables**: Powerful data tables with sorting, filtering, pagination (TanStack Table)
-- **Charts**: Beautiful visualizations with Recharts
-- **Forms**: Type-safe forms with React Hook Form + Zod validation
+| Section | Primary Color | Hex Code | Usage |
+|---------|---------------|-----------|-------|
+| Development | Green | #06b6d4 | Project cards, badges |
+| Primary/Name | Purple | #d946ef | Your name, logo, buttons |
+| DJ/Accent | Pink | #ec4899 | Tagline, social links, highlights |
+| Audio/Production | Blue | #8b5cf6 | Service cards, badges |
+| DJ/Services/Stats | Orange | #f97316 | DJ icon, service cards, stats |
+| Footer/Links | Emerald | #10b981 | Footer heading, links |
 
-### 🎨 Interactive Features
-- **Animations**: Smooth micro-interactions with Framer Motion
-- **Drag & Drop**: Modern drag-and-drop functionality with DND Kit
-- **Theme Switching**: Built-in dark/light mode support
+**Background**: #000000 (pure black)
+**Text**: #ffffff (pure white)
 
-### 🔐 Backend Integration
-- **Authentication**: Ready-to-use auth flows with NextAuth.js
-- **Database**: Type-safe database operations with Prisma
-- **API Client**: HTTP requests with Fetch + TanStack Query
-- **State Management**: Simple and scalable with Zustand
+## 🔧 Customization
 
-### 🌍 Production Features
-- **Internationalization**: Multi-language support with Next Intl
-- **Image Optimization**: Automatic image processing with Sharp
-- **Type Safety**: End-to-end TypeScript with Zod validation
-- **Essential Hooks**: 100+ useful React hooks with ReactUse for common patterns
+### Update Profile Information
 
-## 🤝 Get Started with Z.ai
+Edit: `src/components/sections/HeroSection.tsx`
+- Name, description, stats
 
-1. **Clone this scaffold** to jumpstart your project
-2. **Visit [chat.z.ai](https://chat.z.ai)** to access your AI coding assistant
-3. **Start building** with intelligent code generation and assistance
-4. **Deploy with confidence** using the production-ready setup
+### Update Projects
+
+Edit: `src/components/sections/DevelopmentSection.tsx`
+- Add your actual projects with links
+
+### Update DJ Information
+
+Edit: `src/components/sections/DJSection.tsx`
+- Bio, genres, venues, services
+
+### Update Music Production
+
+Edit: `src/components/sections/ProductionSection.tsx`
+- Tracks, services
+
+### Update Skills
+
+Edit: `src/components/sections/CreativeSkillsSection.tsx`
+- Add/remove skills as needed
+
+### Update Contact Information
+
+Edit: `src/components/sections/ContactSection.tsx`
+- Email, social links
+
+### Update Footer
+
+Edit: `src/components/layout/Footer.tsx`
+- Social links, branding
+
+### Update Assets
+
+Replace files in `public/images/`:
+- `profile.jpg` - Your profile photo
+- `resume.pdf` - Your resume
+- `dj-performance.jpg` - DJ photo
+- `production.jpg` - Production/studio photo
+
+## 🐛 Troubleshooting
+
+### Port Already in Use
+
+```bash
+# Kill the process using port 3000
+# Windows:
+taskkill /F /IM node.exe
+
+# Mac/Linux:
+kill -9 $(lsof -ti:3000 -tTCP)
+
+# Then run again:
+bun run dev
+```
+
+### Clear Cache and Reinstall
+
+```bash
+# Windows
+rmdir /s /q node_modules
+rmdir /s /q .next
+del package-lock.json
+
+# Mac/Linux
+rm -rf node_modules
+rm -rf .next
+rm package-lock.json
+
+# Reinstall
+bun install
+bun run dev
+```
+
+### Common Issues
+
+**"bun command not found"**
+- Make sure Bun is in your PATH
+- Restart your terminal/command prompt
+- Use full path to bun if needed: `C:\Program Files\bun\bun.exe run dev`
+
+**"ENOENT: no such file or directory"**
+- Make sure you're in the correct directory
+- Check that all files were extracted from the zip
+
+**White page / errors**
+- Clear browser cache (Ctrl+Shift+Delete)
+- Make sure dependencies are installed
+- Check terminal for errors
+
+## 📱 Browser Compatibility
+
+- ✅ Chrome (latest)
+- ✅ Firefox (latest)
+- ✅ Safari (latest)
+- ✅ Edge (latest)
+
+## 🎯 Deployment
+
+This project is optimized for:
+
+- **Vercel** (recommended)
+  ```bash
+  npm install -g vercel
+  vercel
+  ```
+
+- **Netlify**
+  ```bash
+  npm install -g netlify-cli
+  netlify deploy --prod
+  ```
+
+- **Node.js servers** (Heroku, Railway, Render, etc.)
+
+## 📄 License
+
+This is a personal portfolio website by Carlos Miguel V. Bautista. All rights reserved.
+
+## 👤 Support
+
+For questions or issues:
+- Check the error messages in your terminal
+- Ensure you have Node.js 18+ installed
+- Verify all dependencies are installed
+- Make sure no other process is using port 3000
 
 ---
 
-Built with ❤️ for the developer community. Supercharged by [Z.ai](https://chat.z.ai) 🚀
+Built with ❤️ using Next.js 16, TypeScript, Tailwind CSS, and shadcn/ui
