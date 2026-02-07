@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: 215 10% 4%; /* Nearly black */
+  --foreground: 0 0% 100%; /* Pure white */
+  --card: 220 10% 8%; /* Very dark cards */
+  --card-foreground: 0 0% 100%;
+  --popover: 220 10% 8%;
+  --popover-foreground: 0 0% 100%;
+  --primary: 270 70% 60%; /* Bright purple */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 215 10% 20%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 215 10% 20%;
+  --muted-foreground: 0 0% 85%;
+  --accent: 270 60% 40%;
+  --accent-foreground: 0 0% 100%;
+  --border: 270 35% 20%;
+  --input: 270 35% 15%;
+  --ring: 270 70% 55%;
+}
+
+.dark {
+  --background: 215 8% 3%; /* Extra dark background - nearly black */
+  --foreground: 0 0% 98%; /* Bright white text */
+  --card: 230 10% 7%; /* Dark cards with subtle tint */
+  --card-foreground: 0 0% 98%;
+  --popover: 230 10% 7%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 270 70% 60%; /* Bright purple neon */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 10% 15%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 220 10% 15%;
+  --muted-foreground: 0 0% 82%;
+  --accent: 270 60% 35%;
+  --accent-foreground: 0 0% 98%;
+  --border: 270 30% 18%;
+  --input: 270 30% 12%;
+  --ring: 270 70% 55%;
+}
+
+/* Glow effects - more dramatic */
+.soft-glow {
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.2);
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(139, 92, 246, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+  }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Better text rendering */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
